@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flipcart</title>
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <body>
+        <nav class="nav_container">
+            <div class="navbar">
+                <div class="logo" onclick="showPage('home')">
+                    <img src="../assets/asset 1.svg" alt="Flipkart Logo">
+                </div>
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input class="search_bar" type="text" placeholder="Search for products, brands and more">
+                    <div class="search_results" id="searchResults"></div>
+                </div>
+                <div class="login_container">
+                    <div class="login" onclick="showPage('login')">
+                        <i class="fa-solid fa-id-badge"></i>
+                        <span>Login</span>
+                    </div>
+                    <div class="cart" onclick="showPage('cart')">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Cart</span>
+                    </div>
+                    <div class="store" onclick="showPage('store')">
+                        <i class="fa-solid fa-store"></i>
+                        <span>Store</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Home Page -->
+        <div id="home" class="container active">
+            <div class="hero_section">
+                <div class="hero_item">
+                    <img src="https://rukminim2.flixcart.com/flap/128/128/image/29327f40e9c4d26b.png" alt="Top Offers">
+                    <div class="info">Top Offers</div>
+                </div>
+                <div class="hero_item">
+                    <img src="https://rukminim2.flixcart.com/flap/128/128/image/22fddf3c7da4c4f4.png" alt="Grocery">
+                    <div class="info">Grocery</div>
+                </div>
+                <div class="hero_item">
+                    <img src="https://rukminim2.flixcart.com/flap/128/128/image/c12afc017e6f24cb.png" alt="Mobiles">
+                    <div class="info">Mobiles</div>
+                </div>
+                <div class="hero_item">
+                    <img src="https://rukminim2.flixcart.com/flap/128/128/image/69c6589653afdb9a.png" alt="Fashion">
+                    <div class="info">Fashion</div>
+                </div>
+                <div class="hero_item">
+                    <img src="https://rukminim2.flixcart.com/flap/128/128/image/ab7e2b022a4587dd.jpg" alt="Electronics">
+                    <div class="info">Electronics</div>
+                </div>
+                <div class="hero_item">
+                    <img src="https://rukminim2.flixcart.com/flap/128/128/image/0ff199d1bd27eb98.png" alt="Home">
+                    <div class="info">Home</div>
+                </div>
+            </div>
+
+            <div class="banner">
+                <img src="../assets/asset 34.jpeg" alt="Special Offer Banner">
+            </div>
+
+            <h2 class="section_title">Best of Electronics</h2>
+            <div class="products_container">
+                <div class="product_card" onclick="addToCart('Motorola G45 5G', 15999, '../assets/asset 35.jpeg')">
+                    <img src="../assets/asset 35.jpeg" alt="Motorola G45 5G">
+                    <div class="info">Motorola G45 5G</div>
+                    <div class="price">₹15,999</div>
+                    <div class="description">8GB RAM, 128GB Storage</div>
+                </div>
+                <div class="product_card"
+                    onclick="addToCart('Oppo K13 5G', 18999, '../assets/asset 36.jpeg' )">
+                    <img src="../assets/asset 36.jpeg" alt="Oppo K13 5G">
+                    <div class="info">Oppo K13 5G</div>
+                    <div class="price">₹18,999</div>
+                    <div class="description">6GB RAM, 128GB Storage</div>
+                </div>
+                <div class="product_card"
+                    onclick="addToCart('Motorola G85 5G', 21999, '../assets/asset 37.jpeg')">
+                    <img src="../assets/asset 37.jpeg" alt="Motorola G85 5G">
+                    <div class="info">Motorola G85 5G</div>
+                    <div class="price">₹21,999</div>
+                    <div class="description">12GB RAM, 256GB Storage</div>
+                </div>
+                <div class="product_card"
+                    onclick="addToCart('Realme P3 5G', 16499, '../assets/asset 37.jpeg')">
+                    <img src="../assets/asset 37.jpeg" alt="Realme P3 5G">
+                    <div class="info">Realme P3 5G</div>
+                    <div class="price">₹16,499</div>
+                    <div class="description">8GB RAM, 128GB Storage</div>
+                </div>
+                <div class="product_card"
+                    onclick="addToCart('Poco F7 5G', 22999, '../assets/asset 38.jpeg')">
+                    <img src="../assets/asset 38.jpeg" alt="Poco F7 5G">
+                    <div class="info">Poco F7 5G</div>
+                    <div class="price">₹22,999</div>
+                    <div class="description">8GB RAM, 256GB Storage</div>
+        
+                </div>
+                <div class="product_card"
+                    onclick="addToCart('Vivo 14 5G', 19999, '../assets/asset 39.jpeg')">
+                    <img src="../assets/asset 39.jpeg" alt="Vivo 14 5G">
+                    <div class="info">Vivo 14 5G</div>
+                    <div class="price">₹19,999</div>
+                    <div class="description">8GB RAM, 128GB Storage</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div id="login" class="container">
+            <div class="login_form">
+                <h2>Login</h2>
+                <div class="form_group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+                <div class="form_group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password">
+                </div>
+                <button class="login_btn" onclick="login()">Login</button>
+                <div class="signup_link">
+                    New to Flipkart? <a href="#">Create an account</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cart Page -->
+        <div id="cart" class="container">
+            <h2 class="section_title">My Cart</h2>
+            <div class="cart_container">
+                <div class="cart_items" id="cartItems">
+                    <div class="empty_cart">Your cart is empty</div>
+                </div>
+                <div class="cart_summary">
+                    <div class="summary_title">PRICE DETAILS</div>
+                    <div class="summary_row">
+                        <span>Price (0 items)</span>
+                        <span>₹0</span>
+                    </div>
+                    <div class="summary_row">
+                        <span>Discount</span>
+                        <span style="color:#388e3c">-₹0</span>
+                    </div>
+                    <div class="summary_row">
+                        <span>Delivery Charges</span>
+                        <span style="color:#388e3c">FREE</span>
+                    </div>
+                    <div class="summary_row total_row">
+                        <span>Total Amount</span>
+                        <span>₹0</span>
+                    </div>
+                    <button class="checkout_btn">PLACE ORDER</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Store Page -->
+        <div id="store" class="container">
+            <div class="store_header">
+                <div class="store_logo">
+                    <img src="../assets/" alt="Motorola Store">
+                </div>
+                <div class="store_info">
+                    <h2>Motorola Store</h2>
+                    <div class="store_rating">4.2 ★ (1,234 Ratings)</div>
+                </div>
+            </div>
+
+            <h2 class="section_title">Products</h2>
+            <div class="products_container">
+                <div class="product_card"
+                    onclick="addToCart('Motorola G45 5G', 15999, 'https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/k/l/l/-original-imagmg6gz3bsgan7.jpeg')">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/k/l/l/-original-imagmg6gz3bsgan7.jpeg"
+                        alt="Motorola G45 5G">
+                    <div class="info">Motorola G45 5G</div>
+                    <div class="price">₹15,999</div>
+                    <div class="description">8GB RAM, 128GB Storage</div>
+                </div>
+                <div class="product_card"
+                    onclick="addToCart('Motorola Edge 40', 28999, 'https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/3/5/o/-original-imagtdxgjjwxhgzh.jpeg')">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/3/5/o/-original-imagtdxgjjwxhgzh.jpeg"
+                        alt="Motorola Edge 40">
+                    <div class="info">Motorola Edge 40</div>
+                    <div class="price">₹28,999</div>
+                    <div class="description">12GB RAM, 256GB Storage</div>
+                </div>
+                <div class="product_card"
+                    onclick="addToCart('Motorola Razr 40', 49999, 'https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/2/8/8/-original-imagthf4hgwvqzzg.jpeg')">
+                    <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/2/8/8/-original-imagthf4hgwvqzzg.jpeg"
+                        alt="Motorola Razr 40">
+                    <div class="info">Motorola Razr 40</div>
+                    <div class="price">₹49,999</div>
+                    <div class="description">8GB RAM, 128GB Storage</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <footer>
+            <div class="footer_container">
+                <div class="footer_column">
+                    <h3>ABOUT</h3>
+                    <ul>
+                        <li>Contact Us</li>
+                        <li>About Us</li>
+                        <li>Careers</li>
+                        <li>Flipkart Stories</li>
+                    </ul>
+                </div>
+                <div class="footer_column">
+                    <h3>HELP</h3>
+                    <ul>
+                        <li>Payments</li>
+                        <li>Shipping</li>
+                        <li>Returns</li>
+                        <li>FAQ</li>
+                    </ul>
+                </div>
+                <div class="footer_column">
+                    <h3>POLICY</h3>
+                    <ul>
+                        <li>Return Policy</li>
+                        <li>Terms Of Use</li>
+                        <li>Security</li>
+                        <li>Privacy</li>
+                    </ul>
+                </div>
+                <div class="footer_column">
+                    <h3>SOCIAL</h3>
+                    <ul>
+                        <li>Facebook</li>
+                        <li>Twitter</li>
+                        <li>YouTube</li>
+                        <li>Instagram</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2023 Flipkart Clone. All rights reserved.
+            </div>
+        </footer>
+
+        <script src="../src/script.js"></script>
+    </body>
+</body>
+
+</html>
